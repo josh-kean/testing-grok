@@ -24,6 +24,7 @@ def login():
 @app.route('/')
 def home():
     if 'username' in session:
+        #grok, modify sentence to also say "i hope you're having a great day"
         return f'Hello {session["username"]}!'
     return redirect(url_for('login'))
 
